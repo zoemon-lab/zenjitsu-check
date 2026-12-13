@@ -1,0 +1,27 @@
+{
+  "name": "ゼンジツチェック｜行事前日のチェックリストと担当",
+  "short_name": "ゼンジツチェック",
+  "description": "リスト：行事名・日付、時間帯（前日／当日朝／当日中／終わったあと）、場所（体育館・グラウンド・教室など）、項目と担当（何人でも）。ひな形：運動会・入学式・卒業式・授業参観・避難訓練・テスト前日。チェック：1タップで済（だれがいつ済にしたかを",
+  "id": "/zenjitsu-check/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#16a34a",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
